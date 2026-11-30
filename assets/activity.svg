@@ -23,10 +23,10 @@
 <g opacity="0">
 <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.40s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="0.40s" fill="freeze"/>
-<rect x="28" y="67" width="74" height="26" rx="13" fill="#6d28d9"/>
-<text x="65" y="85" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#ffffff" text-anchor="middle">PUSH</text>
-<text x="120" y="82" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">Pushed 0 commits</text>
-<text x="120" y="100" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">Mazennaji · 11d ago</text>
+<rect x="28" y="67" width="74" height="26" rx="13" fill="#a78bfa"/>
+<text x="65" y="85" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#1a0f33" text-anchor="middle">NEW</text>
+<text x="120" y="82" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">No recent public activity</text>
+<text x="120" y="100" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">Mazennaji · 1m ago</text>
 </g>
 
 </svg>
