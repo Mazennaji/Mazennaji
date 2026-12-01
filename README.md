@@ -8,16 +8,17 @@
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white&label=mazennaji.dev)](https://mazennaji.dev)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&label=Mazen%20Naji)](https://www.linkedin.com/in/mazen-naji/)&nbsp;
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&label=mazen.naji.1)](mailto:mazen.naji.1@gmail.com)&nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&label=MazenNaji)](https://leetcode.com/u/MazenNaji/)&nbsp;
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black&label=mazen__naji__1)](https://www.hackerrank.com/profile/mazen_naji_1)
-
-<img src="https://komarev.com/ghpvc/?username=Mazennaji&label=PROFILE%20VIEWS&color=6d28d9&style=for-the-badge" alt="Profile views"/>&nbsp;
-<img src="https://img.shields.io/github/followers/Mazennaji?label=FOLLOWERS&style=for-the-badge&color=8b5cf6&labelColor=0d0020&logo=github" alt="Followers"/>&nbsp;
-<img src="https://img.shields.io/badge/BASED%20IN-LEBANON-a78bfa?style=for-the-badge&labelColor=0d0020" alt="Based in Lebanon"/>&nbsp;
-<img src="https://img.shields.io/badge/OPEN%20TO-WORK%20%2F%20COLLABS-2ea043?style=for-the-badge&labelColor=0d0020" alt="Open to work"/>
+<a href="https://mazennaji.dev"><img src="./assets/badges/portfolio.svg" alt="Portfolio" height="44"/></a>
+<a href="https://www.linkedin.com/in/mazen-naji/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" height="44"/></a>
+<a href="mailto:mazen.naji.1@gmail.com"><img src="./assets/badges/gmail.svg" alt="Gmail" height="44"/></a>
+<br/>
+<a href="https://leetcode.com/u/MazenNaji/"><img src="./assets/badges/leetcode.svg" alt="LeetCode" height="44"/></a>
+<a href="https://www.hackerrank.com/profile/mazen_naji_1"><img src="./assets/badges/hackerrank.svg" alt="HackerRank" height="44"/></a>
+<br/>
+<img src="./assets/badges/views.svg" alt="Profile views" height="44"/>
+<a href="https://github.com/Mazennaji?tab=followers"><img src="./assets/badges/followers.svg" alt="GitHub followers" height="44"/></a>
+<img src="./assets/badges/location.svg" alt="Based in Lebanon" height="44"/>
+<img src="./assets/badges/open.svg" alt="Open to work and collabs" height="44"/>
 
 <br/><br/>
 
@@ -169,8 +170,8 @@ Right now I'm going deep on **reinforcement learning**, **procedural world gener
 
 <br/><br/>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Open%20Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/MazenNaji/)&nbsp;
-[![HackerRank](https://img.shields.io/badge/HackerRank-Open%20Profile-00EA64?style=flat-square&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/mazen_naji_1)
+<a href="https://leetcode.com/u/MazenNaji/"><img src="./assets/badges/leetcode.svg" alt="LeetCode profile" height="44"/></a>
+<a href="https://www.hackerrank.com/profile/mazen_naji_1"><img src="./assets/badges/hackerrank.svg" alt="HackerRank profile" height="44"/></a>
 
 </div>
 
@@ -193,9 +194,9 @@ Got a product idea, an AI experiment, or a game world that needs an engineer?
 
 <br/>
 
-[![Email Me](https://img.shields.io/badge/Email%20Me-6d28d9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0020)](mailto:mazen.naji.1@gmail.com)&nbsp;
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0020)](https://www.linkedin.com/in/mazen-naji/)&nbsp;
-[![View Portfolio](https://img.shields.io/badge/View%20Portfolio-a78bfa?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0020)](https://mazennaji.dev)
+[![Email Me](https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a0d0d)](mailto:mazen.naji.1@gmail.com)&nbsp;
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1626)](https://www.linkedin.com/in/mazen-naji/)&nbsp;
+[![View Portfolio](https://img.shields.io/badge/View%20Portfolio-ffffff?style=for-the-badge&logo=vercel&logoColor=black&labelColor=000000)](https://mazennaji.dev)
 
 <br/>
 

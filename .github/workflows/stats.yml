@@ -11,6 +11,7 @@ on:
       - scripts/generate-profile.mjs
       - scripts/generate-sections.mjs
       - scripts/generate-activity.mjs
+      - scripts/generate-badges.mjs
       - data/timeline.json
 
 permissions:
@@ -37,6 +38,10 @@ jobs:
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_LOGIN: Mazennaji
       - run: node scripts/generate-activity.mjs
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_LOGIN: Mazennaji
+      - run: node scripts/generate-badges.mjs
         env:
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_LOGIN: Mazennaji
