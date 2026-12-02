@@ -8,17 +8,17 @@
 
 <br/><br/>
 
-<a href="https://mazennaji.dev"><img src="./assets/badges/portfolio.svg" alt="Portfolio" height="44"/></a>
-<a href="https://www.linkedin.com/in/mazen-naji/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" height="44"/></a>
-<a href="mailto:mazen.naji.1@gmail.com"><img src="./assets/badges/gmail.svg" alt="Gmail" height="44"/></a>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ffffff?style=for-the-badge&logo=vercel&logoColor=black&label=MAZENNAJI.DEV&labelColor=000000)](https://mazennaji.dev)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&label=MAZEN%20NAJI&labelColor=0b1626)](https://www.linkedin.com/in/mazen-naji/)&nbsp;
+[![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&label=MAZEN.NAJI.1&labelColor=1a0d0d)](mailto:mazen.naji.1@gmail.com)
 <br/>
-<a href="https://leetcode.com/u/MazenNaji/"><img src="./assets/badges/leetcode.svg" alt="LeetCode" height="44"/></a>
-<a href="https://www.hackerrank.com/profile/mazen_naji_1"><img src="./assets/badges/hackerrank.svg" alt="HackerRank" height="44"/></a>
-<br/>
-<img src="./assets/badges/views.svg" alt="Profile views" height="44"/>
-<a href="https://github.com/Mazennaji?tab=followers"><img src="./assets/badges/followers.svg" alt="GitHub followers" height="44"/></a>
-<img src="./assets/badges/location.svg" alt="Based in Lebanon" height="44"/>
-<img src="./assets/badges/open.svg" alt="Open to work and collabs" height="44"/>
+[![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&label=MAZENNAJI&labelColor=1a1205)](https://leetcode.com/u/MazenNaji/)&nbsp;
+[![HackerRank](https://img.shields.io/badge/HACKERRANK-00EA64?style=for-the-badge&logo=hackerrank&logoColor=00EA64&label=MAZEN__NAJI__1&labelColor=03170c)](https://www.hackerrank.com/profile/mazen_naji_1)
+
+<img src="https://komarev.com/ghpvc/?username=Mazennaji&label=PROFILE%20VIEWS&color=0ea5e9&labelColor=0b1a24&style=for-the-badge" alt="Profile views"/>&nbsp;
+<a href="https://github.com/Mazennaji?tab=followers"><img src="https://img.shields.io/github/followers/Mazennaji?label=FOLLOWERS&style=for-the-badge&color=e6edf3&labelColor=0d1117&logo=github&logoColor=white" alt="GitHub followers"/></a>&nbsp;
+<img src="https://img.shields.io/badge/BASED%20IN-LEBANON-ed1c24?style=for-the-badge&labelColor=1c0f12&logo=googlemaps&logoColor=ff5a64" alt="Based in Lebanon"/>&nbsp;
+<img src="https://img.shields.io/badge/OPEN%20TO-WORK%20%2F%20COLLABS-2ea043?style=for-the-badge&labelColor=0b1a12&logo=statuspage&logoColor=34d399" alt="Open to work"/>
 
 <br/><br/>
 
@@ -87,12 +87,7 @@ Right now I'm going deep on **reinforcement learning**, **procedural world gener
 
 | Project | Stack | What it does |
 |:--|:--|:--|
-| **[ai-intelligence-platform-java-ml](https://github.com/Mazennaji/ai-intelligence-platform-java-ml)** | Java · ★ 1 | An all-in-one Java Machine Learning platform integrating fraud detection, regression, NLP, recommendation systems, and deep learning with Spring Boot REST APIs and production-ready ML pipelines. |
-| **[developers-community-platform](https://github.com/Mazennaji/developers-community-platform)** | TypeScript | A full stack developer community built with Next.js 16, GitHub authentication, MongoDB, and server-side rendering. |
-| **[mindmap-ai](https://github.com/Mazennaji/mindmap-ai)** | TypeScript | AI-powered 3D knowledge mapping platform, build interactive concept maps from PDFs, study with an AI tutor, collaborate in real-time, and track your progress. Built with Next.js, Supabase, Firebase, Three.js, GSAP, Framer Motion, and React Native. |
-| **[cedar-chatbot](https://github.com/Mazennaji/cedar-chatbot)** | Python | A trilingual (English, Arabic, Lebanese dialect) context-aware chatbot built with Hugging Face Transformers, featuring Lebanese Arabizi normalization, conversation memory, a FastAPI backend, and a Streamlit chat UI. |
-| **[it-helpdesk-ticketing-system](https://github.com/Mazennaji/it-helpdesk-ticketing-system)** | C# | Full-stack IT Help Desk & Ticketing system built with React, ASP.NET Core & SQL Server. Employees submit and track tickets while agents manage assignment, priority, and resolution from a central dashboard. Features JWT auth, role-based access, real-time notifications, and OpenAI-powered categorization. |
-| **[ridepin-platform](https://github.com/Mazennaji/ridepin-platform)** | Dart | A full-stack ride-booking platform built with Laravel, Flutter, and Filament that connects riders and drivers through secure APIs, ride lifecycle management, driver availability, payments, ratings, and role-based workflows. |
+| **[CEDAR Chatbot](https://github.com/Mazennaji/cedar-chatbot)** | Python | Trilingual chatbot with an RL module |
 
 <!--PROJECTS:END-->
 
@@ -170,13 +165,13 @@ Right now I'm going deep on **reinforcement learning**, **procedural world gener
 <div align="center">
 
 <a href="https://leetcode.com/u/MazenNaji/">
-<img src="https://leetcard.jacoblin.cool/MazenNaji?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0&radius=12" alt="LeetCode stats" width="500"/>
+<img src="./assets/leetcode.svg" alt="LeetCode stats for MazenNaji" width="100%"/>
 </a>
 
 <br/><br/>
 
-<a href="https://leetcode.com/u/MazenNaji/"><img src="./assets/badges/leetcode.svg" alt="LeetCode profile" height="44"/></a>
-<a href="https://www.hackerrank.com/profile/mazen_naji_1"><img src="./assets/badges/hackerrank.svg" alt="HackerRank profile" height="44"/></a>
+[![LeetCode](https://img.shields.io/badge/LeetCode-Open%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=1a1205)](https://leetcode.com/u/MazenNaji/)&nbsp;
+[![HackerRank](https://img.shields.io/badge/HackerRank-Open%20Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=00EA64&labelColor=03170c)](https://www.hackerrank.com/profile/mazen_naji_1)
 
 </div>
 
@@ -208,7 +203,7 @@ Got a product idea, an AI experiment, or a game world that needs an engineer?
 > *"The best way to predict the future is to invent it."*
 > Alan Kay
 
-<sub>Last updated: <!--UPDATED:START-->Dec 1, 2026<!--UPDATED:END--></sub>
+<sub>Last updated: <!--UPDATED:START-->Nov 17, 2026<!--UPDATED:END--></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0040,50:0d0020,100:000000&height=150&section=footer&text=If%20the%20code%20hits%20different%2C%20drop%20a%20star&fontSize=14&fontColor=a78bfa&animation=twinkling&fontAlignY=72" alt="Footer"/>
 

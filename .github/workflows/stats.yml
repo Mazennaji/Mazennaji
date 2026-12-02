@@ -12,6 +12,7 @@ on:
       - scripts/generate-sections.mjs
       - scripts/generate-activity.mjs
       - scripts/generate-badges.mjs
+      - scripts/generate-leetcode.mjs
       - data/timeline.json
 
 permissions:
@@ -45,6 +46,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_LOGIN: Mazennaji
+      - run: node scripts/generate-leetcode.mjs
+        env:
+          LC_USER: MazenNaji
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
