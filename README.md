@@ -194,14 +194,15 @@ Got a product idea, an AI experiment, or a game world that needs an engineer?
 
 <br/>
 
-[![Email Me](https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a0d0d)](mailto:mazen.naji.1@gmail.com)&nbsp;
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1626)](https://www.linkedin.com/in/mazen-naji/)&nbsp;
-[![View Portfolio](https://img.shields.io/badge/View%20Portfolio-ffffff?style=for-the-badge&logo=vercel&logoColor=black&labelColor=000000)](https://mazennaji.dev)
+<a href="mailto:mazen.naji.1@gmail.com"><img src="./assets/cta/email.svg" alt="Email me" height="80"/></a>
+<a href="https://www.linkedin.com/in/mazen-naji/"><img src="./assets/cta/linkedin.svg" alt="Connect on LinkedIn" height="80"/></a>
+<a href="https://mazennaji.dev"><img src="./assets/cta/portfolio.svg" alt="View portfolio" height="80"/></a>
 
 <br/>
 
-> *"The best way to predict the future is to invent it."*
-> Alan Kay
+<img src="./assets/cta/quote.svg" alt="The best way to predict the future is to invent it. Alan Kay" width="640"/>
+
+<br/>
 
 <sub>Last updated: <!--UPDATED:START-->Nov 17, 2026<!--UPDATED:END--></sub>
 
