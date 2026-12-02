@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ffffff?style=for-the-badge&logo=vercel&logoColor=black&label=MAZENNAJI.DEV&labelColor=000000)](https://mazennaji.dev)&nbsp;
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ffffff?style=for-the-badge&logo=vercel&logoColor=white&label=MAZENNAJI.DEV&labelColor=000000)](https://mazennaji.dev)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&label=MAZEN%20NAJI&labelColor=0b1626)](https://www.linkedin.com/in/mazen-naji/)&nbsp;
 [![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&label=MAZEN.NAJI.1&labelColor=1a0d0d)](mailto:mazen.naji.1@gmail.com)
 <br/>
@@ -196,7 +196,7 @@ Got a product idea, an AI experiment, or a game world that needs an engineer?
 
 [![Email Me](https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a0d0d)](mailto:mazen.naji.1@gmail.com)&nbsp;
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1626)](https://www.linkedin.com/in/mazen-naji/)&nbsp;
-[![View Portfolio](https://img.shields.io/badge/View%20Portfolio-ffffff?style=for-the-badge&logo=vercel&logoColor=black&labelColor=000000)](https://mazennaji.dev)
+[![View Portfolio](https://img.shields.io/badge/View%20Portfolio-ffffff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000)](https://mazennaji.dev)
 
 <br/>
 
