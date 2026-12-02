@@ -41,16 +41,47 @@ function ago(iso) {
   return `${Math.round(s / 86400 / 30)}mo ago`;
 }
 
+// Since Oct 2025 the Events API no longer includes commit counts/messages in PushEvent
+// payloads. We look them up through the regular REST API instead (compare before...head).
+async function enrichPush(e) {
+  const p = e.payload || {};
+  if (Array.isArray(p.commits) && p.commits.length) {
+    // old-style payload still present (e.g. GitHub Enterprise)
+    p._n = p.distinct_size ?? p.size ?? p.commits.length;
+    p._last = p.commits[p.commits.length - 1].message.split('\n')[0];
+    return;
+  }
+  const repo = e.repo.name;
+  const { before, head } = p;
+  try {
+    if (!head) throw new Error('no head');
+    if (!before || /^0+$/.test(before)) {
+      // brand-new branch: no base to compare with, so read the head commit
+      const c = await api(`/repos/${repo}/commits/${head}`);
+      p._n = 1;
+      p._last = c.commit.message.split('\n')[0];
+    } else {
+      const c = await api(`/repos/${repo}/compare/${before}...${head}`);
+      p._n = Math.max(1, c.total_commits ?? c.commits.length);
+      const last = c.commits[c.commits.length - 1];
+      p._last = last ? last.commit.message.split('\n')[0] : '';
+    }
+  } catch (err) {
+    // private repo / force push / rate limit: still a real push, never show 0
+    console.warn(`! could not read commits for ${repo}: ${String(err.message).slice(0, 80)}`);
+    p._n = 1;
+    p._last = '';
+  }
+}
+
 function describe(e) {
   const repo = e.repo.name.split('/').pop();
   const p = e.payload || {};
   const base = { repo, when: e.created_at };
   switch (e.type) {
     case 'PushEvent': {
-      const commits = p.commits || [];
-      const n = p.distinct_size ?? p.size ?? commits.length ?? 1;
-      const last = commits.length ? commits[commits.length - 1].message.split('\n')[0] : '';
-      return { ...base, kind: 'PUSH', n: n || 1, text: last || `Pushed ${n} commit${n === 1 ? '' : 's'}` };
+      const n = Math.max(1, p._n || 1);
+      return { ...base, kind: 'PUSH', n, text: p._last || `Pushed ${n} commit${n === 1 ? '' : 's'}` };
     }
     case 'PullRequestEvent': {
       if (!p.pull_request) return null;
@@ -136,10 +167,12 @@ ${body}
 async function main() {
   if (!TOKEN) throw new Error('GH_TOKEN is not set');
   const events = await api(`/users/${LOGIN}/events/public?per_page=100`);
+  // look up real commit counts for the most recent pushes (only these can reach the card)
+  await Promise.all(events.filter(e => e.type === 'PushEvent').slice(0, 25).map(enrichPush));
   mkdirSync(OUT, { recursive: true });
   const items = collect(events);
   writeFileSync(`${OUT}/activity.svg`, activitySvg(items));
-  console.log(items.map(i => `${i.kind} ${i.repo} ${i.text}`));
+  console.log(items.map(i => `${i.kind} ${i.repo} (${i.n ?? '-'}) ${i.text}`));
 }
 
 main().catch(e => {
