@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="228" viewBox="0 0 456 228" role="img" aria-label="ridepin-platform: A ride-booking platform connecting riders and drivers: secure APIs, ride lifecycle, payments, ratings and role-based workflows.">
+  <title>ridepin-platform</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121826"/><stop offset="1" stop-color="#090c14"/></linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0fb5f0" stop-opacity=".85"/><stop offset=".5" stop-color="#0fb5f0" stop-opacity=".14"/><stop offset="1" stop-color="#0fb5f0" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0fb5f0" stop-opacity="0"/><stop offset=".5" stop-color="#0fb5f0"/><stop offset="1" stop-color="#0fb5f0" stop-opacity="0"/></linearGradient>
+    <filter id="halo" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="12"/></filter>
+    <clipPath id="clip"><rect width="440" height="212" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .b{animation:enter .8s cubic-bezier(.2,.8,.2,1) 0.60s both}
+    .halo{animation:breathe 5s ease-in-out 0.60s infinite}
+    .sweep{animation:slide 7s cubic-bezier(.4,0,.2,1) 4.7s infinite both}
+    .arrow{animation:nudge 2.4s ease-in-out 2.25s infinite}
+    .dot{animation:pulse 2.6s ease-in-out 0.60s infinite}
+    .name{font-family:'Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:20px;font-weight:800;fill:#f9fafb;letter-spacing:-.01em}
+    .desc{font-family:'Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:13px;fill:#aab3c5}
+    .meta{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:12px;font-weight:700;fill:#8a93a6;letter-spacing:.06em}
+    .lang{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.08em;fill:#2cc4ff}
+    .chip{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:11px;font-weight:600;fill:#d6dbe6}
+    @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @keyframes breathe{0%,100%{opacity:.08}50%{opacity:.2}}
+    @keyframes slide{0%{transform:translateX(-200px)}30%{transform:translateX(640px)}100%{transform:translateX(640px)}}
+    @keyframes nudge{0%,60%,100%{transform:translateX(0)}30%{transform:translateX(3px)}}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @media (prefers-reduced-motion:reduce){.b,.halo,.sweep,.arrow,.dot{animation:none}}
+  </style>
+  <g class="b">
+    <rect class="halo" x="14" y="14" width="428" height="200" rx="22" fill="#0fb5f0" filter="url(#halo)" opacity=".12"/>
+    <g transform="translate(8 8)">
+      <rect width="440" height="212" rx="20" fill="url(#bg)"/>
+      <rect width="440" height="95.4" rx="20" fill="url(#gloss)"/>
+      <rect x=".7" y=".7" width="438.6" height="210.6" rx="19.3" fill="none" stroke="url(#bd)" stroke-width="1.4"/>
+      <rect x="40" y="1" width="360" height="2" fill="url(#top)" opacity=".8"/>
+
+      <circle class="dot" cx="38" cy="35" r="4.5" fill="#2cc4ff"/>
+      <text class="lang" x="50" y="39">DART</text>
+      
+
+      <circle cx="396" cy="36" r="16" fill="#0fb5f0" fill-opacity=".14" stroke="#0fb5f0" stroke-opacity=".5"/>
+      <g class="arrow"><path d="M390 36h12m-5-5 5 5-5 5" fill="none" stroke="#2cc4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+      <text class="name" x="32" y="84">ridepin-platform</text>
+      <text class="desc" x="32" y="112">A ride-booking platform connecting riders and drivers:</text>
+      <text class="desc" x="32" y="131">secure APIs, ride lifecycle, payments, ratings and</text>
+      <text class="desc" x="32" y="150">role-based workflows.</text>
+
+      <g><rect x="32" y="170" width="70" height="24" rx="12" fill="#0fb5f0" fill-opacity=".10" stroke="#0fb5f0" stroke-opacity=".35"/>
+      <text class="chip" x="67" y="186" text-anchor="middle">Laravel</text></g>
+      <g><rect x="110" y="170" width="70" height="24" rx="12" fill="#0fb5f0" fill-opacity=".10" stroke="#0fb5f0" stroke-opacity=".35"/>
+      <text class="chip" x="145" y="186" text-anchor="middle">Flutter</text></g>
+      <g><rect x="188" y="170" width="77" height="24" rx="12" fill="#0fb5f0" fill-opacity=".10" stroke="#0fb5f0" stroke-opacity=".35"/>
+      <text class="chip" x="226.5" y="186" text-anchor="middle">Filament</text></g>
+
+      <g clip-path="url(#clip)"><rect class="sweep" x="-80" y="0" width="80" height="212" fill="url(#sweep)"/></g>
+    </g>
+  </g>
+</svg>

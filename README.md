@@ -85,14 +85,11 @@ Right now I'm going deep on **reinforcement learning**, **procedural world gener
 
 <!--PROJECTS:START-->
 
-| Project | Stack | What it does |
-|:--|:--|:--|
-| **[ai-intelligence-platform-java-ml](https://github.com/Mazennaji/ai-intelligence-platform-java-ml)** | Java · ★ 1 | An all-in-one Java Machine Learning platform integrating fraud detection, regression, NLP, recommendation systems, and deep learning with Spring Boot REST APIs and production-ready ML pipelines. |
-| **[developers-community-platform](https://github.com/Mazennaji/developers-community-platform)** | TypeScript | A full stack developer community built with Next.js 16, GitHub authentication, MongoDB, and server-side rendering. |
-| **[mindmap-ai](https://github.com/Mazennaji/mindmap-ai)** | TypeScript | AI-powered 3D knowledge mapping platform, build interactive concept maps from PDFs, study with an AI tutor, collaborate in real-time, and track your progress. Built with Next.js, Supabase, Firebase, Three.js, GSAP, Framer Motion, and React Native. |
-| **[cedar-chatbot](https://github.com/Mazennaji/cedar-chatbot)** | Python | A trilingual (English, Arabic, Lebanese dialect) context-aware chatbot built with Hugging Face Transformers, featuring Lebanese Arabizi normalization, conversation memory, a FastAPI backend, and a Streamlit chat UI. |
-| **[it-helpdesk-ticketing-system](https://github.com/Mazennaji/it-helpdesk-ticketing-system)** | C# | Full-stack IT Help Desk & Ticketing system built with React, ASP.NET Core & SQL Server. Employees submit and track tickets while agents manage assignment, priority, and resolution from a central dashboard. Features JWT auth, role-based access, real-time notifications, and OpenAI-powered categorization. |
-| **[ridepin-platform](https://github.com/Mazennaji/ridepin-platform)** | Dart | A full-stack ride-booking platform built with Laravel, Flutter, and Filament that connects riders and drivers through secure APIs, ride lifecycle management, driver availability, payments, ratings, and role-based workflows. |
+<a href="https://github.com/Mazennaji/ai-intelligence-platform-java-ml"><img src="./assets/projects/ai-intelligence-platform-java-ml.svg" alt="ai-intelligence-platform-java-ml" width="49%"/></a>&nbsp;<a href="https://github.com/Mazennaji/developers-community-platform"><img src="./assets/projects/developers-community-platform.svg" alt="developers-community-platform" width="49%"/></a>
+<br/>
+<a href="https://github.com/Mazennaji/mindmap-ai"><img src="./assets/projects/mindmap-ai.svg" alt="mindmap-ai" width="49%"/></a>&nbsp;<a href="https://github.com/Mazennaji/cedar-chatbot"><img src="./assets/projects/cedar-chatbot.svg" alt="cedar-chatbot" width="49%"/></a>
+<br/>
+<a href="https://github.com/Mazennaji/it-helpdesk-ticketing-system"><img src="./assets/projects/it-helpdesk-ticketing-system.svg" alt="it-helpdesk-ticketing-system" width="49%"/></a>&nbsp;<a href="https://github.com/Mazennaji/ridepin-platform"><img src="./assets/projects/ridepin-platform.svg" alt="ridepin-platform" width="49%"/></a>
 
 <!--PROJECTS:END-->
 
@@ -113,21 +110,7 @@ Right now I'm going deep on **reinforcement learning**, **procedural world gener
 ## Tech Arsenal
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=cs,ts,js,python,cpp,java,go,rust,kotlin,dart&theme=dark&perline=10" alt="Languages"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=react,next,nuxt,vue,angular,svelte,tailwind,threejs,graphql&theme=dark&perline=9" alt="Frontend"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,django,laravel,spring,rabbitmq,prisma&theme=dark&perline=8" alt="Backend"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,redis,firebase,supabase&theme=dark&perline=7" alt="Databases"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,linux,githubactions,pytorch,tensorflow&theme=dark&perline=8" alt="Cloud and AI"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=flutter,androidstudio,unity,unreal,godot,blender&theme=dark&perline=6" alt="Mobile and game dev"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea,maven,gradle,arduino&theme=dark&perline=8" alt="Tools"/>
-
+<img src="./assets/tech-arsenal.svg" alt="Tech arsenal: languages, frontend, backend, databases, cloud and AI, mobile and game dev, tools" width="100%"/>
 </div>
 
 ## How I Work
@@ -209,7 +192,7 @@ Got a product idea, an AI experiment, or a game world that needs an engineer?
 
 <br/>
 
-<sub>Last updated: <!--UPDATED:START-->Dec 2, 2026<!--UPDATED:END--></sub>
+<sub>Last updated: <!--UPDATED:START-->Nov 17, 2026<!--UPDATED:END--></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0040,50:0d0020,100:000000&height=150&section=footer&text=If%20the%20code%20hits%20different%2C%20drop%20a%20star&fontSize=14&fontColor=a78bfa&animation=twinkling&fontAlignY=72" alt="Footer"/>
 

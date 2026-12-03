@@ -13,6 +13,8 @@ on:
       - scripts/generate-activity.mjs
       - scripts/generate-badges.mjs
       - scripts/generate-leetcode.mjs
+      - scripts/generate-cta.mjs
+      - scripts/generate-projects.mjs
       - data/timeline.json
 
 permissions:
@@ -38,6 +40,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_LOGIN: Mazennaji
+      - run: node scripts/generate-projects.mjs
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_LOGIN: Mazennaji
       - run: node scripts/generate-activity.mjs
         env:
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
@@ -49,6 +55,7 @@ jobs:
       - run: node scripts/generate-leetcode.mjs
         env:
           LC_USER: MazenNaji
+      - run: node scripts/generate-cta.mjs
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
