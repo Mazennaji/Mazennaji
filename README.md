@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=900&lines=Full+stack+systems+from+pixel-perfect+UI+to+distributed+backends;Reinforcement+learning%2C+LLM+pipelines+and+procedural+worlds;Turning+ambiguous+ideas+into+shipped%2C+scalable+products" alt="Typing animation"/>
+<img src="./assets/typing.svg" alt="Full stack systems from pixel-perfect UI to distributed backends. Reinforcement learning, LLM pipelines and procedural worlds. Turning ambiguous ideas into shipped, scalable products" width="100%"/>
 
 <br/><br/>
 
@@ -39,26 +39,15 @@
 
 ## About
 
-<table>
-<tr>
-<td width="46%" valign="middle">
+<div align="center">
 
-I'm **Mazen**, a software engineer who loses track of time when something is being built. A neural net, a multiplayer server or an end-to-end web app, it makes no difference to me. I take ideas that are still fuzzy and make them fast, solid and long-lived, owning everything from the **interface** to the **API** to the **infrastructure** underneath.
+<img src="./assets/about.svg" alt="I'm Mazen, a software engineer who takes fuzzy ideas and makes them fast, solid and long-lived, from interface to API to infrastructure. Currently deep on reinforcement learning, procedural world generation and distributed systems. Building AI pipelines, gameplay systems and full-stack products. Always down for open source, hackathons and side projects." width="100%"/>
 
-Right now I'm going deep on **reinforcement learning**, **procedural world generation** and **distributed systems**. I read the docs and the source, and I'll happily chase one strange bug at 2am.
+<br/><br/>
 
-- **Building:** AI pipelines, gameplay systems, scalable full-stack products
-- **Leveling up:** RL, procedural generation, distributed systems
-- **Always down for:** open source, hackathons, ambitious side projects
+<img src="./assets/terminal.svg" alt="Animated terminal showing Mazen's profile" width="80%"/>
 
-</td>
-<td width="54%" align="center" valign="middle">
-
-<img src="./assets/terminal.svg" alt="Animated terminal showing Mazen's profile" width="100%"/>
-
-</td>
-</tr>
-</table>
+</div>
 
 <div align="center">
 <img src="./assets/divider.svg" alt="" width="70%"/>
@@ -68,14 +57,8 @@ Right now I'm going deep on **reinforcement learning**, **procedural world gener
 
 <div align="center">
 
-| Domain | Focus |
-|:--|:--|
-| **Full Stack Engineering** | End-to-end products, responsive frontends, scalable APIs, auth and data modeling, CI/CD |
-| **AI Systems** | LLM pipelines, RL agents, computer vision, generative models |
-| **Web Platforms** | Real-time apps, micro-frontends, design-system-driven UIs |
-| **Mobile and Desktop** | React Native, Flutter, C# WinForms |
-| **Game Development** | Gameplay systems, shaders, procedural generation, AI NPCs |
-| **Cloud and DevOps** | Containerised services, CI/CD, distributed infrastructure |
+<img src="./assets/what-i-build.svg" alt="What I build: full stack engineering, AI systems, web platforms, mobile and desktop, game development, cloud and DevOps" width="100%"/>
+
 
 </div>
 
@@ -117,12 +100,8 @@ Right now I'm going deep on **reinforcement learning**, **procedural world gener
 
 <div align="center">
 
-| Principle | What it means |
-|:--|:--|
-| **Own the whole stack** | Comfortable from the CSS to the database index |
-| **Design for scale early** | Clean boundaries, observable services, no accidental monoliths |
-| **Performance is a feature** | Profile first, optimise with evidence |
-| **Craft over hype** | Boring, reliable foundations beat trendy rewrites |
+<img src="./assets/how-i-work.svg" alt="How I work: own the whole stack, design for scale early, performance is a feature, craft over hype" width="100%"/>
+
 
 </div>
 
@@ -194,6 +173,6 @@ Got a product idea, an AI experiment, or a game world that needs an engineer?
 
 <sub>Last updated: <!--UPDATED:START-->Nov 17, 2026<!--UPDATED:END--></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0040,50:0d0020,100:000000&height=150&section=footer&text=If%20the%20code%20hits%20different%2C%20drop%20a%20star&fontSize=14&fontColor=a78bfa&animation=twinkling&fontAlignY=72" alt="Footer"/>
+<img src="./assets/footer.svg" alt="If the code hits different, drop a star" width="100%"/>
 
 </div>

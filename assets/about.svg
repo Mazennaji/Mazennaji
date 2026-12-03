@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="393" viewBox="0 0 900 393" role="img" aria-label="About Mazen">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121826"/><stop offset="1" stop-color="#090c14"/></linearGradient></defs>
+<style>.e{animation:in .8s cubic-bezier(.2,.8,.2,1) both}.p{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:15.5px;fill:#b6bfd0}.b{font-weight:700;fill:#c4b5fd}.h{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:15px;font-weight:800}.d{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:12.5px;fill:#9aa4b8}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style>
+<g class="e"><rect x="6" y="6" width="888" height="259" rx="20" fill="url(#bg)" stroke="#a78bfa" stroke-opacity=".3" stroke-width="1.2"/><rect x="24" y="34" width="4" height="203" rx="2" fill="#a78bfa"/>
+<text class="p" x="52" y="52">I'm <tspan class="b">Mazen</tspan>, a software engineer who loses track of time when something is being built.</text>
+<text class="p" x="52" y="79">A neural net, a multiplayer server or an end-to-end web app, it makes no difference to me.</text>
+<text class="p" x="52" y="106">I take ideas that are still fuzzy and make them fast, solid and long-lived,</text>
+<text class="p" x="52" y="133">owning everything from the <tspan class="b">interface</tspan> to the <tspan class="b">API</tspan> to the <tspan class="b">infrastructure</tspan> underneath.</text>
+<text class="p" x="52" y="174">Right now I'm going deep on <tspan class="b">reinforcement learning</tspan>, <tspan class="b">procedural world generation</tspan></text>
+<text class="p" x="52" y="201">and <tspan class="b">distributed systems</tspan>. I read the docs and the source,</text>
+<text class="p" x="52" y="228">and I'll happily chase one strange bug at 2am.</text>
+</g>
+<g class="e" style="animation-delay:0.25s"><rect x="6" y="279" width="290" height="108" rx="18" fill="url(#bg)" stroke="#3b9cff" stroke-opacity=".35" stroke-width="1.2"/><rect x="26" y="301" width="4" height="64" rx="2" fill="#3b9cff"/><text class="h" x="46" y="317" fill="#3b9cff">Building</text><text class="d" x="46" y="341">AI pipelines, gameplay systems,</text><text class="d" x="46" y="360">scalable full-stack products</text></g>
+<g class="e" style="animation-delay:0.37s"><rect x="305" y="279" width="290" height="108" rx="18" fill="url(#bg)" stroke="#a78bfa" stroke-opacity=".35" stroke-width="1.2"/><rect x="325" y="301" width="4" height="64" rx="2" fill="#a78bfa"/><text class="h" x="345" y="317" fill="#a78bfa">Leveling up</text><text class="d" x="345" y="341">RL, procedural generation,</text><text class="d" x="345" y="360">distributed systems</text></g>
+<g class="e" style="animation-delay:0.49s"><rect x="604" y="279" width="290" height="108" rx="18" fill="url(#bg)" stroke="#34d399" stroke-opacity=".35" stroke-width="1.2"/><rect x="624" y="301" width="4" height="64" rx="2" fill="#34d399"/><text class="h" x="644" y="317" fill="#34d399">Always down for</text><text class="d" x="644" y="341">Open source, hackathons,</text><text class="d" x="644" y="360">ambitious side projects</text></g>
+</svg>
