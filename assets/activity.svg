@@ -25,8 +25,8 @@
 <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="0.40s" fill="freeze"/>
 <rect x="28" y="67" width="74" height="26" rx="13" fill="#6d28d9"/>
 <text x="65" y="85" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#ffffff" text-anchor="middle">PUSH</text>
-<text x="120" y="82" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">Merge pull request #81 from Mazennaji/fix/navbar-true-center-design</text>
-<text x="120" y="100" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 36 commits · 23h ago</text>
+<text x="120" y="82" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">Merge pull request #72 from Mazennaji/feat/web-api-docs-page</text>
+<text x="120" y="100" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 124 commits · 2d ago</text>
 </g>
 <rect x="28" y="109" width="944" height="1" fill="#2a1a4d" opacity="0.7"/>
 <g opacity="0">
@@ -35,7 +35,7 @@
 <rect x="28" y="119" width="74" height="26" rx="13" fill="#6d28d9"/>
 <text x="65" y="137" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#ffffff" text-anchor="middle">PUSH</text>
 <text x="120" y="134" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">Merge pull request #53 from Mazennaji/fix/onboarding-and-create-issue-modal</text>
-<text x="120" y="152" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 53 commits · 2d ago</text>
+<text x="120" y="152" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 37 commits · 3d ago</text>
 </g>
 <rect x="28" y="161" width="944" height="1" fill="#2a1a4d" opacity="0.7"/>
 <g opacity="0">
@@ -44,7 +44,7 @@
 <rect x="28" y="171" width="74" height="26" rx="13" fill="#8b5cf6"/>
 <text x="65" y="189" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#ffffff" text-anchor="middle">PR</text>
 <text x="120" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">Merged #86 undefined</text>
-<text x="120" y="204" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 22h ago</text>
+<text x="120" y="204" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 2d ago</text>
 </g>
 <rect x="28" y="213" width="944" height="1" fill="#2a1a4d" opacity="0.7"/>
 <g opacity="0">
@@ -53,7 +53,7 @@
 <rect x="28" y="223" width="74" height="26" rx="13" fill="#8b5cf6"/>
 <text x="65" y="241" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#ffffff" text-anchor="middle">PR</text>
 <text x="120" y="238" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">Opened #86 undefined</text>
-<text x="120" y="256" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 22h ago</text>
+<text x="120" y="256" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 2d ago</text>
 </g>
 <rect x="28" y="265" width="944" height="1" fill="#2a1a4d" opacity="0.7"/>
 <g opacity="0">
@@ -61,8 +61,8 @@
 <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="1.00s" fill="freeze"/>
 <rect x="28" y="275" width="74" height="26" rx="13" fill="#6d28d9"/>
 <text x="65" y="293" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#ffffff" text-anchor="middle">PUSH</text>
-<text x="120" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">Merge pull request #34 from Mazennaji/feat/issue-dependencies</text>
-<text x="120" y="308" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 8 commits · 2d ago</text>
+<text x="120" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">Pushed 1 commit</text>
+<text x="120" y="308" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 3d ago</text>
 </g>
 <rect x="28" y="317" width="944" height="1" fill="#2a1a4d" opacity="0.7"/>
 <g opacity="0">
@@ -71,7 +71,7 @@
 <rect x="28" y="327" width="74" height="26" rx="13" fill="#8b5cf6"/>
 <text x="65" y="345" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#ffffff" text-anchor="middle">PR</text>
 <text x="120" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e0d0ff">Merged #85 undefined</text>
-<text x="120" y="360" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 22h ago</text>
+<text x="120" y="360" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6b5fa0">bugtrackr-rails · 2d ago</text>
 </g>
 
 </svg>

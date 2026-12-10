@@ -171,7 +171,7 @@ Got a product idea, an AI experiment, or a game world that needs an engineer?
 
 <br/>
 
-<sub>Last updated: <!--UPDATED:START-->Dec 9, 2026<!--UPDATED:END--></sub>
+<sub>Last updated: <!--UPDATED:START-->Dec 10, 2026<!--UPDATED:END--></sub>
 
 <img src="./assets/footer.svg" alt="If the code hits different, drop a star" width="100%"/>
 
