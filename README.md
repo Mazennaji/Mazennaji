@@ -96,7 +96,7 @@
 ## Tech Arsenal
 
 <div align="center">
-<img src="./assets/tech-arsenal.svg" alt="Tech arsenal: languages, frontend, backend, databases, cloud and AI, mobile and game dev, tools" width="100%"/>
+<img src="./assets/tech-arsenal.svg" alt="Tech arsenal: languages, frontend, backend, databases, cloud and AI, mobile and game dev, quality and ops including Sentry, tools" width="100%"/>
 </div>
 
 <div align="center">
