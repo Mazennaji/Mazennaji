@@ -21,7 +21,7 @@
 <feGaussianBlur stdDeviation="4"/>
 </filter>
 </defs>
-<rect x="1" y="1" width="493" height="218" rx="20" fill="#0d0020" fill-opacity="0.35" stroke="#2a1a4d" stroke-width="1.5"/>
+<rect x="1" y="1" width="493" height="218" rx="20" fill="#0b0614" stroke="#2a1a4d" stroke-width="1.5"/>
 <rect x="1" y="1" width="493" height="218" rx="20" fill="none" stroke="url(#sheen)" stroke-width="2.5" pathLength="1000" stroke-dasharray="140 860">
 <animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="7s" repeatCount="indefinite"/>
 </rect>

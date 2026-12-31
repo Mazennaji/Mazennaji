@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="327" height="80" viewBox="0 0 327 80" role="img" aria-label="Connect on LinkedIn">
   <title>Connect on LinkedIn</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121826"/><stop offset="1" stop-color="#090c14"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#150a28"/><stop offset="1" stop-color="#0b0614"/></linearGradient>
     <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b97ee" stop-opacity=".9"/><stop offset=".5" stop-color="#3b97ee" stop-opacity=".18"/><stop offset="1" stop-color="#3b97ee" stop-opacity=".65"/></linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b97ee"/><stop offset="1" stop-color="#0A66C2"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".9"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".18"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".65"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
     <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <filter id="halo" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
     <clipPath id="clip"><rect width="307" height="60" rx="17"/></clipPath>
@@ -14,8 +14,8 @@
     .halo{animation:breathe 4.5s ease-in-out 0.12s infinite}
     .sweep{animation:slide 5.5s cubic-bezier(.4,0,.2,1) 2.8s infinite both}
     .arrow{animation:nudge 2.2s ease-in-out 1.3s infinite}
-    .t{font-family:'Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:16px;font-weight:700;fill:#f3f4f6}
-    .s{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:11px;fill:#8a93a6}
+    .t{font-family:'Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:16px;font-weight:700;fill:#e0d0ff}
+    .s{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:11px;fill:#9d8fd0}
     @keyframes enter{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
     @keyframes breathe{0%,100%{opacity:.15}50%{opacity:.38}}
     @keyframes slide{0%{transform:translateX(-120px)}28%{transform:translateX(427px)}100%{transform:translateX(427px)}}
@@ -23,7 +23,7 @@
     @media (prefers-reduced-motion:reduce){.b,.halo,.sweep,.arrow{animation:none}}
   </style>
   <g class="b">
-    <rect class="halo" x="10" y="10" width="307" height="60" rx="17" fill="#3b97ee" filter="url(#halo)" opacity=".25"/>
+    <rect class="halo" x="10" y="10" width="307" height="60" rx="17" fill="#a78bfa" filter="url(#halo)" opacity=".25"/>
     <g transform="translate(10 10)">
       <rect width="307" height="60" rx="17" fill="url(#bg)"/>
       <rect width="307" height="30" rx="17" fill="url(#gloss)"/>
