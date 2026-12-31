@@ -15,8 +15,6 @@
 <a href="https://leetcode.com/u/MazenNaji/"><img src="./assets/badges/leetcode.svg" alt="LeetCode" height="44"/></a>
 <a href="https://www.hackerrank.com/profile/mazen_naji_1"><img src="./assets/badges/hackerrank.svg" alt="HackerRank" height="44"/></a>
 <br/>
-<img src="./assets/badges/views.svg" alt="Profile views" height="44"/>
-<a href="https://github.com/Mazennaji?tab=followers"><img src="./assets/badges/followers.svg" alt="GitHub followers" height="44"/></a>
 <img src="./assets/badges/location.svg" alt="Based in Lebanon" height="44"/>
 <img src="./assets/badges/open.svg" alt="Open to work and collabs" height="44"/>
 
@@ -113,18 +111,8 @@
 
 <div align="center">
 
-<img src="./assets/streak.svg" alt="GitHub streak" width="100%"/>
-
-<br/>
-
 <img src="./assets/stats.svg" alt="GitHub stats" width="49%"/>&nbsp;<img src="./assets/languages.svg" alt="Top languages" width="49%"/>
 
-</div>
-
-## Recent Activity
-
-<div align="center">
-<img src="./assets/activity.svg" alt="Recent public GitHub activity" width="100%"/>
 </div>
 
 ## Competitive Programming
@@ -144,12 +132,6 @@
 
 <div align="center">
 <img src="./assets/divider.svg" alt="" width="70%"/>
-</div>
-
-## Contribution Snake
-
-<div align="center">
-<img src="./assets/contribution-snake.svg" alt="GitHub contribution snake" width="96%"/>
 </div>
 
 ## Let's Build Something
