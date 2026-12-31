@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="322" height="60" viewBox="0 0 322 60" role="img" aria-label="MAZEN__NAJI__1 HACKERRANK">
   <title>MAZEN__NAJI__1 · HACKERRANK</title>
   <defs>
-    <linearGradient id="val" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3df08f"/><stop offset="1" stop-color="#00c853"/></linearGradient>
-    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00EA64" stop-opacity=".85"/><stop offset=".5" stop-color="#00EA64" stop-opacity=".18"/><stop offset="1" stop-color="#00EA64" stop-opacity=".6"/></linearGradient>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121826"/><stop offset="1" stop-color="#090c14"/></linearGradient>
+    <linearGradient id="val" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".85"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".18"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".6"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#150a28"/><stop offset="1" stop-color="#0b0614"/></linearGradient>
     <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <filter id="halo" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
@@ -14,7 +14,7 @@
     .halo{animation:breathe 4.5s ease-in-out 0.36s infinite}
     .sweep{animation:sweep 6s cubic-bezier(.4,0,.2,1) 4.00s infinite}
     .ring{transform-box:fill-box;transform-origin:center;animation:ping 1.9s ease-out infinite}
-    .lbl{font-size:12px;font-weight:600;letter-spacing:.09em;fill:#aab3c5}
+    .lbl{font-size:12px;font-weight:600;letter-spacing:.09em;fill:#9d8fd0}
     .val{font-size:12px;font-weight:800;letter-spacing:.09em}
     @keyframes enter{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
     @keyframes breathe{0%,100%{opacity:.18}50%{opacity:.42}}
@@ -23,13 +23,13 @@
     @media (prefers-reduced-motion:reduce){.b,.halo,.sweep,.ring{animation:none}}
   </style>
   <g class="b">
-    <rect class="halo" x="8" y="8" width="306" height="44" rx="13" fill="#00EA64" filter="url(#halo)" opacity=".25"/>
+    <rect class="halo" x="8" y="8" width="306" height="44" rx="13" fill="#a78bfa" filter="url(#halo)" opacity=".25"/>
     <g transform="translate(8 8)">
       <rect width="306" height="44" rx="13" fill="url(#bg)"/>
       <rect width="306" height="22" rx="13" fill="url(#gloss)"/>
       <rect x=".6" y=".6" width="304.8" height="42.8" rx="12.4" fill="none" stroke="url(#bd)" stroke-width="1.2"/>
 
-      <rect x="5" y="5" width="34" height="34" rx="9" fill="#0e141b"/>
+      <rect x="5" y="5" width="34" height="34" rx="9" fill="#120025"/>
       <rect x="5" y="5" width="34" height="17" rx="9" fill="url(#gloss)" opacity=".6"/>
       <g transform="translate(13 13) scale(0.75)"><path d="M0 0v24h24V0zm9.95 8.002h1.805c.061 0 .111.05.111.111v7.767c0 .061-.05.111-.11.111H9.95c-.061 0-.111-.05-.111-.11v-2.87H7.894v2.87c0 .06-.05.11-.11.11H5.976a.11.11 0 01-.11-.11V8.112c0-.06.05-.11.11-.11h1.806c.061 0 .11.05.11.11v2.869H9.84v-2.87c0-.06.05-.11.11-.11zm2.999 0h5.778c.061 0 .111.05.111.11v7.767a.11.11 0 01-.11.112h-5.78a.11.11 0 01-.11-.11V8.111c0-.06.05-.11.11-.11z" fill="#00EA64"/></g>
 
@@ -38,7 +38,7 @@
       <rect x="185" y="5" width="116" height="34" rx="9" fill="url(#val)"/>
       <rect x="185" y="5" width="116" height="17" rx="9" fill="url(#gloss)" opacity=".5"/>
       <g clip-path="url(#vclip)"><rect class="sweep" x="145" y="5" width="40" height="34" fill="url(#sweep)"/></g>
-      <text class="val" x="243" y="26.2" text-anchor="middle" fill="#03170c">HACKERRANK</text>
+      <text class="val" x="243" y="26.2" text-anchor="middle" fill="#ffffff">HACKERRANK</text>
     </g>
   </g>
 </svg>

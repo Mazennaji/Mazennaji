@@ -57,14 +57,15 @@
 
 <img src="./assets/what-i-build.svg" alt="What I build: full stack engineering, AI systems, web platforms, mobile and desktop, game development, cloud and DevOps" width="100%"/>
 
+</div>
 
+<div align="center">
+<img src="./assets/divider.svg" alt="" width="70%"/>
 </div>
 
 ## Selected Work
 
 <div align="center">
-
-<!--PROJECTS:START-->
 
 <a href="https://github.com/Mazennaji/ai-intelligence-platform-java-ml"><img src="./assets/projects/ai-intelligence-platform-java-ml.svg" alt="ai-intelligence-platform-java-ml" width="49%"/></a>&nbsp;<a href="https://github.com/Mazennaji/developers-community-platform"><img src="./assets/projects/developers-community-platform.svg" alt="developers-community-platform" width="49%"/></a>
 <br/>
@@ -72,9 +73,9 @@
 <br/>
 <a href="https://github.com/Mazennaji/it-helpdesk-ticketing-system"><img src="./assets/projects/it-helpdesk-ticketing-system.svg" alt="it-helpdesk-ticketing-system" width="49%"/></a>&nbsp;<a href="https://github.com/Mazennaji/ridepin-platform"><img src="./assets/projects/ridepin-platform.svg" alt="ridepin-platform" width="49%"/></a>
 
-<!--PROJECTS:END-->
+<br/>
 
-[Browse all repositories](https://github.com/Mazennaji?tab=repositories)
+<a href="https://github.com/Mazennaji?tab=repositories"><img src="./assets/browse-repos.svg" alt="Browse all repositories"/></a>
 
 </div>
 
@@ -88,10 +89,18 @@
 <img src="./assets/timeline.svg" alt="Timeline of education and experience" width="100%"/>
 </div>
 
+<div align="center">
+<img src="./assets/divider.svg" alt="" width="70%"/>
+</div>
+
 ## Tech Arsenal
 
 <div align="center">
 <img src="./assets/tech-arsenal.svg" alt="Tech arsenal: languages, frontend, backend, databases, cloud and AI, mobile and game dev, tools" width="100%"/>
+</div>
+
+<div align="center">
+<img src="./assets/divider.svg" alt="" width="70%"/>
 </div>
 
 ## How I Work
@@ -99,7 +108,6 @@
 <div align="center">
 
 <img src="./assets/how-i-work.svg" alt="How I work: own the whole stack, design for scale early, performance is a feature, craft over hype" width="100%"/>
-
 
 </div>
 
@@ -113,6 +121,10 @@
 
 <img src="./assets/stats.svg" alt="GitHub stats" width="49%"/>&nbsp;<img src="./assets/languages.svg" alt="Top languages" width="49%"/>
 
+</div>
+
+<div align="center">
+<img src="./assets/divider.svg" alt="" width="70%"/>
 </div>
 
 ## Competitive Programming
@@ -153,7 +165,7 @@ Got a product idea, an AI experiment, or a game world that needs an engineer?
 
 <br/>
 
-<sub>Last updated: <!--UPDATED:START-->Dec 29, 2026<!--UPDATED:END--></sub>
+<sub>Last updated: Dec 29, 2026</sub>
 
 <img src="./assets/footer.svg" alt="If the code hits different, drop a star" width="100%"/>
 
